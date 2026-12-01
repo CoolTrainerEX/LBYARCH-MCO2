@@ -21,7 +21,7 @@ int main(int argc, char const *argv[])
     accel(in, out, size);
 
     for (size_t i = 0; i < size; i++)
-        printf("%d", out[i]);
+        printf("%d\n", out[i]);
 
     free(in);
     free(out);

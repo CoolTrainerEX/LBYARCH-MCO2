@@ -2,7 +2,7 @@
 
 ## Build and run
 
-Run `build.bat` or `build.sh` (NASM and GCC need to be globally installed).
+Run `build.bat` (NASM and GCC need to be globally installed).
 
 ## Execution time and short analysis of the performance
 

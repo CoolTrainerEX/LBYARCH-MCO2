@@ -1,6 +1,6 @@
 # LBYARCH-MCO2
 
-#Section: S30C
+##Section: S30C
 
 ## Members
 - Go, Miguel

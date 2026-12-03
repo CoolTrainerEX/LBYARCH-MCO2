@@ -1,5 +1,11 @@
 # LBYARCH-MCO2
 
+**Section:** S30C
+
+## Members
+- Go, Miguel
+- Uy, Justin
+
 ## Build and run
 
 Run `build.bat` (NASM and GCC need to be globally installed).

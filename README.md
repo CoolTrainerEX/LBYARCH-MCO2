@@ -47,7 +47,7 @@ Run `build.bat` (NASM and GCC need to be globally installed).
 |Avg|0.000120|0.000587|0.005290|0.057237|
 
 ## Screenshot of the program output with the correctness check
-<img width="1109" height="622" alt="image" src="https://github.com/user-attachments/assets/7b8bf1f3-05cb-44c9-9eb4-813771867a75" />
+<img width="1114" height="593" alt="image" src="https://github.com/user-attachments/assets/953f92d7-36af-4dfd-a5e1-94204b4cb73e" />
 
 ## Short videos
 

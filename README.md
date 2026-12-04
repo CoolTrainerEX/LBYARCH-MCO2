@@ -11,8 +11,11 @@
 Run `build.bat` (NASM and GCC need to be globally installed).
 
 To run bench.c, use:
+
 nasm -f win64 .\accel.asm
+
 gcc -Wall .\accel.obj .\bench.c -o bench.exe
+
 .\bench.exe
 
 ## Execution time and short analysis of the performance

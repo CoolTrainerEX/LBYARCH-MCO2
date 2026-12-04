@@ -49,5 +49,4 @@ Run `build.bat` (NASM and GCC need to be globally installed).
 ## Screenshot of the program output with the correctness check
 <img width="1105" height="580" alt="image" src="https://github.com/user-attachments/assets/10d9db84-0e9a-4e94-8de6-c2a1cd9192c4" />
 ## Short videos
-
-<!-- TODO (5-10mins) showing your source code, compilation, and execution of the C and x86-64 program -->
+https://drive.google.com/drive/u/1/folders/1OoMz6IZiHBwU_jsOs0NvqQZSH1O-2RK-
